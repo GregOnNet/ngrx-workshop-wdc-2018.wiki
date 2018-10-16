@@ -205,7 +205,7 @@ export class CreateTask {
   constructor(public payload: Task) {}
 }
 
-export type TasksActionUnion = CreateTask;
+export type TaskboardActions = LoadTaskboards | CreateTask;
 ```
 
 ## Handle Action
