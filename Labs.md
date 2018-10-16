@@ -196,7 +196,7 @@ That's why we introduce an _Action Creator_.
 ```ts
 /* taskboard.actions.ts */
 export enum TasksActionTypes {
-  Create: '[Tasks] Create new Task'
+  Create = '[Tasks] Create new Task'
 }
 
 export class CreateTask {
