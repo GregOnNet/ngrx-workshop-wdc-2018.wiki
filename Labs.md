@@ -194,7 +194,7 @@ That's why we introduce an _Action Creator_.
 - Add the Action CreateTask having a type and a payload of type _Task_.
 
 ```ts
-/* tasks.actions.ts */
+/* taskboard.actions.ts */
 export enum TasksActionTypes {
   Create: '[Tasks] Create new Task'
 }
