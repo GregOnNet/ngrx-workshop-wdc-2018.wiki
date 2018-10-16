@@ -348,7 +348,7 @@ Therefore we introduce _Effects_ handling asynchronous operations.
 @Effect loadAll = this.actions$.pipe(
   ofType(EffectsActionTypes.Create),
   switchMap(action => this._yourTasksService.loadAll()),
-  map(tasks => new CreateSuccess(tasks))
+  map(tasks => new LoadAllSuccess(tasks))
 )
 ```
 
